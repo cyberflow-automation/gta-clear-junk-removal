@@ -35,7 +35,7 @@ export default function Hero() {
             <span>MISSISSAUGA & GTA</span>
           </motion.a>
 
-          <h1 className="display mt-7 text-[clamp(48px,8.4vw,112px)] font-extrabold leading-[0.92]">
+          <h1 className="display mt-7 text-[clamp(46px,6.6vw,96px)] font-extrabold leading-[0.92]">
             {lines.map((l, i) => (
               <span key={l} className="-mb-[0.1em] block overflow-hidden pb-[0.14em]">
                 <motion.span
