@@ -37,7 +37,7 @@ export default function Hero() {
 
           <h1 className="display mt-7 text-[clamp(48px,8.4vw,112px)] font-extrabold leading-[0.92]">
             {lines.map((l, i) => (
-              <span key={l} className="block overflow-hidden pb-[0.05em]">
+              <span key={l} className="-mb-[0.1em] block overflow-hidden pb-[0.14em]">
                 <motion.span
                   className={`block ${i === 1 ? "text-emerald2" : ""}`}
                   initial={{ y: "105%", clipPath: "inset(0 0 100% 0)" }}
